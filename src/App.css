@@ -101,3 +101,35 @@ nav {
   gap: 18px;
   align-items: center;
 }
+
+.coin-detail-title {
+  color: white;
+}
+
+.coin-detail-image {
+  width: 100px;
+  height: 100px;
+}
+
+.coin-detail-description {
+  color: white;
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.coin-detail-table {
+  color: white;
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 80%;
+}
+
+.coin-detail-table th,
+.coin-detail-table td {
+  border: 1px solid white;
+  padding: 10px;
+}
+
+.coin-detail-link {
+  color: lightblue;
+}
