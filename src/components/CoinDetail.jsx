@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router";
+import CoinChart from "./CoinChart"
 import "../App.css";
 
 const API_KEY = import.meta.env.VITE_APP_API_KEY;
@@ -104,6 +105,8 @@ function CoinDetail() {
                     </tbody>
                 </table>
             )}
+            // conditional rendering of the CoinChart component ONLY if the symbol exists.
+            {symbol && <CoinChart symbol={symbol} market="USD" />}
         </div>
     );
 }
